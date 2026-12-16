@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Enrollment__c</fullName>
+    <label>Enrollment</label>
+    <pluralLabel>Enrollments</pluralLabel>
+    <nameField>
+        <label>Enrollment Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>Private</sharingModel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <enableBulkApi>true</enableBulkApi>
+    <fields>
+        <fullName>Cohort__c</fullName>
+        <label>Cohort</label>
+        <type>Lookup</type>
+        <referenceTo>Cohort__c</referenceTo>
+        <relationshipName>Enrollments</relationshipName>
+        <required>true</required>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Associate__c</fullName>
+        <label>Associate</label>
+        <type>Lookup</type>
+        <referenceTo>Contact</referenceTo>
+        <relationshipName>Enrollments</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Mentor__c</fullName>
+        <label>Mentor</label>
+        <type>Lookup</type>
+        <referenceTo>User</referenceTo>
+        <relationshipName>Mentor_Enrollments</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetName>Enrollment_Status</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>At_Risk_Reason__c</fullName>
+        <label>At Risk Reason</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Mentor_Notes__c</fullName>
+        <label>Mentor Notes</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Days_in_Program__c</fullName>
+        <label>Days in Program</label>
+        <type>Number</type>
+        <precision>10</precision>
+        <scale>0</scale>
+        <formula>TODAY() - Cohort__r.Start_Date__c</formula>
+    </fields>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <content>Enrollment_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <type>Flexipage</type>
+    </actionOverrides>
+</CustomObject>

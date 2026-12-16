@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Track</fullName>
+    <masterLabel>Track</masterLabel>
+    <sorted>false</sorted>
+    <customValue>
+        <fullName>00_Ecosystem</fullName>
+        <default>false</default>
+        <label>00 Ecosystem</label>
+    </customValue>
+    <customValue>
+        <fullName>01_Admin</fullName>
+        <default>false</default>
+        <label>01 Admin</label>
+    </customValue>
+    <customValue>
+        <fullName>02_Developer</fullName>
+        <default>false</default>
+        <label>02 Developer</label>
+    </customValue>
+    <customValue>
+        <fullName>03_Consultant</fullName>
+        <default>false</default>
+        <label>03 Consultant</label>
+    </customValue>
+    <customValue>
+        <fullName>Capstone</fullName>
+        <default>false</default>
+        <label>Capstone</label>
+    </customValue>
+</GlobalValueSet>

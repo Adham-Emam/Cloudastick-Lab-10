@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Session__c.Instructor_led</members>
+        <members>Session__c.Milestone</members>
+        <name>RecordType</name>
+    </types>
+    <types>
+        <members>Session__c-Instructor-led Layout</members>
+        <members>Session__c-Milestone Layout</members>
+        <name>Layout</name>
+    </types>
+    <types><members>Academy</members><name>CustomApplication</name></types>
+    <types><members>Enrollment__c_Record_Page</members><name>FlexiPage</name></types>
+    <version>68.0</version>
+</Package>

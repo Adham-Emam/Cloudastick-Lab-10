@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Profile xmlns="http://soap.sforce.com/2006/04/metadata">
+    <custom>false</custom>
+    <layoutAssignments>
+        <layout>Session__c-Instructor-led Layout</layout>
+        <recordType>Session__c.Instructor_led</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Session__c-Milestone Layout</layout>
+        <recordType>Session__c.Milestone</recordType>
+    </layoutAssignments>
+</Profile>

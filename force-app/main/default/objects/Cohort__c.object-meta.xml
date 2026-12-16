@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cohort__c</fullName>
+    <label>Cohort</label>
+    <pluralLabel>Cohorts</pluralLabel>
+    <nameField>
+        <label>Cohort Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>Read</sharingModel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <enableBulkApi>true</enableBulkApi>
+    <fields>
+        <fullName>Start_Date__c</fullName>
+        <label>Start Date</label>
+        <type>Date</type>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>End_Date__c</fullName>
+        <label>End Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetName>Cohort_Status</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Capacity__c</fullName>
+        <label>Capacity</label>
+        <type>Number</type>
+        <precision>10</precision>
+        <scale>0</scale>
+    </fields>
+</CustomObject>

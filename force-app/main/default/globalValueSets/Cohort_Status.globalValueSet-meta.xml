@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cohort_Status</fullName>
+    <masterLabel>Cohort Status</masterLabel>
+    <sorted>false</sorted>
+    <customValue>
+        <fullName>Planned</fullName>
+        <default>true</default>
+        <label>Planned</label>
+    </customValue>
+    <customValue>
+        <fullName>Running</fullName>
+        <default>false</default>
+        <label>Running</label>
+    </customValue>
+    <customValue>
+        <fullName>Graduated</fullName>
+        <default>false</default>
+        <label>Graduated</label>
+    </customValue>
+</GlobalValueSet>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sessions_Attended__c</fullName>
+    <label>Sessions Attended</label>
+    <type>Summary</type>
+    <summaryOperation>COUNT</summaryOperation>
+    <summaryForeignKey>Attendance__c.Enrollment__c</summaryForeignKey>
+    <summaryFilterItems>
+        <field>Attendance__c.Present__c</field>
+        <operation>equals</operation>
+        <value>true</value>
+    </summaryFilterItems>
+</CustomField>

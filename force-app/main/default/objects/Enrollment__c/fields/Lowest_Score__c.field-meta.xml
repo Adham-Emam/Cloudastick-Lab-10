@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lowest_Score__c</fullName>
+    <label>Lowest Score</label>
+    <type>Summary</type>
+    <summaryOperation>MIN</summaryOperation>
+    <summaryForeignKey>Milestone_Result__c.Enrollment__c</summaryForeignKey>
+    <summarizedField>Milestone_Result__c.Score__c</summarizedField>
+</CustomField>

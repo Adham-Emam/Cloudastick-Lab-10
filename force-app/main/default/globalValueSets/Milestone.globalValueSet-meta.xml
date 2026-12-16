@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Milestone</fullName>
+    <masterLabel>Milestone</masterLabel>
+    <sorted>false</sorted>
+    <customValue>
+        <fullName>Milestone_1</fullName>
+        <default>false</default>
+        <label>1</label>
+    </customValue>
+    <customValue>
+        <fullName>Milestone_2</fullName>
+        <default>false</default>
+        <label>2</label>
+    </customValue>
+    <customValue>
+        <fullName>Milestone_3</fullName>
+        <default>false</default>
+        <label>3</label>
+    </customValue>
+    <customValue>
+        <fullName>Milestone_4</fullName>
+        <default>false</default>
+        <label>4</label>
+    </customValue>
+    <customValue>
+        <fullName>Milestone_5</fullName>
+        <default>false</default>
+        <label>5</label>
+    </customValue>
+    <customValue>
+        <fullName>Milestone_6</fullName>
+        <default>false</default>
+        <label>6</label>
+    </customValue>
+</GlobalValueSet>

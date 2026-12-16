@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Attendance__c</fullName>
+    <label>Attendance</label>
+    <pluralLabel>Attendances</pluralLabel>
+    <nameField>
+        <label>Attendance Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>ControlledByParent</sharingModel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <fields>
+        <fullName>Session__c</fullName>
+        <label>Session</label>
+        <type>MasterDetail</type>
+        <referenceTo>Session__c</referenceTo>
+        <relationshipName>Attendance_Sessions</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Enrollment__c</fullName>
+        <label>Enrollment</label>
+        <type>MasterDetail</type>
+        <referenceTo>Enrollment__c</referenceTo>
+        <relationshipName>Enrollment_Attendances</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Present__c</fullName>
+        <label>Present</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+</CustomObject>

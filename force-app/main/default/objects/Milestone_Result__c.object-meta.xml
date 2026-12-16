@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Milestone_Result__c</fullName>
+    <label>Milestone Result</label>
+    <pluralLabel>Milestone Results</pluralLabel>
+    <nameField>
+        <label>Milestone Result Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>ControlledByParent</sharingModel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <fields>
+        <fullName>Enrollment__c</fullName>
+        <label>Enrollment</label>
+        <type>MasterDetail</type>
+        <referenceTo>Enrollment__c</referenceTo>
+        <relationshipName>Milestone_Results</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Milestone__c</fullName>
+        <label>Milestone</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetName>Milestone</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Score__c</fullName>
+        <label>Score</label>
+        <type>Percent</type>
+        <precision>3</precision>
+        <scale>0</scale>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Retake__c</fullName>
+        <label>Retake</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Passed__c</fullName>
+        <label>Passed</label>
+        <type>Checkbox</type>
+        <formula>Score__c &gt;= 0.8</formula>
+    </fields>
+</CustomObject>

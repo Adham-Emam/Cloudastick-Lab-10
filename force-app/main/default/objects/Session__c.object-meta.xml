@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Session__c</fullName>
+    <label>Session</label>
+    <pluralLabel>Sessions</pluralLabel>
+    <nameField>
+        <label>Session Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>ControlledByParent</sharingModel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <fields>
+        <fullName>Cohort__c</fullName>
+        <label>Cohort</label>
+        <type>MasterDetail</type>
+        <referenceTo>Cohort__c</referenceTo>
+        <relationshipName>Sessions</relationshipName>
+    </fields>
+    <fields>
+        <fullName>Track__c</fullName>
+        <label>Track</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetName>Track</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Day__c</fullName>
+        <label>Day</label>
+        <type>Number</type>
+        <precision>10</precision>
+        <scale>0</scale>
+    </fields>
+    <fields>
+        <fullName>Session_Date__c</fullName>
+        <label>Session Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Instructor__c</fullName>
+        <label>Instructor</label>
+        <type>Lookup</type>
+        <referenceTo>User</referenceTo>
+        <relationshipName>Instructor</relationshipName>
+    </fields>
+</CustomObject>
