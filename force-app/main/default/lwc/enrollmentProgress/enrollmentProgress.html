@@ -1,0 +1,79 @@
+<template>
+  <lightning-card title="Enrollment Progress" icon-name="standard:education">
+    <lightning-button
+      slot="actions"
+      label="Mark Attended"
+      variant="brand"
+      onclick={handleMarkAttended}
+      disabled={isMarkAttendedDisabled}
+    >
+    </lightning-button>
+
+    <div class="slds-p-around_medium">
+      <template if:true={isLoading}>
+        <lightning-spinner
+          alternative-text="Loading progress"
+          size="small"
+        ></lightning-spinner>
+      </template>
+
+      <template if:true={error}>
+        <div class="slds-text-color_error slds-m-bottom_small">{error}</div>
+      </template>
+
+      <template if:true={progressData}>
+        <div class="slds-grid slds-wrap slds-m-bottom_medium">
+          <div
+            class="slds-col slds-size_1-of-1 slds-medium-size_6-of-12 slds-m-bottom_x-small"
+          >
+            <div class="slds-text-title_caps">Attendance</div>
+            <div class="slds-text-heading_small">{attendanceText}</div>
+          </div>
+          <div
+            class="slds-col slds-size_1-of-1 slds-medium-size_6-of-12 slds-m-bottom_x-small"
+          >
+            <div class="slds-text-title_caps">Next Session</div>
+            <div class="slds-text-body_regular">{nextSessionText}</div>
+          </div>
+        </div>
+
+        <template if:true={hasMilestones}>
+          <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+            <thead>
+              <tr class="slds-line-height_reset">
+                <th scope="col">
+                  <div class="slds-truncate" title="Milestone">Milestone</div>
+                </th>
+                <th scope="col">
+                  <div class="slds-truncate" title="Latest Score">
+                    Latest Score
+                  </div>
+                </th>
+                <th scope="col">
+                  <div class="slds-truncate" title="Result">Result</div>
+                </th>
+                <th scope="col">
+                  <div class="slds-truncate" title="Attempts">Attempts</div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <template for:each={progressData.milestones} for:item="m">
+                <tr key={m.milestone}>
+                  <td>{m.milestone}</td>
+                  <td>{m.latestScore}%</td>
+                  <td>{m.statusLabel}</td>
+                  <td>{m.attemptCount}</td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </template>
+
+        <template if:false={hasMilestones}>
+          <p class="slds-text-color_weak">No milestone results recorded yet.</p>
+        </template>
+      </template>
+    </div>
+  </lightning-card>
+</template>

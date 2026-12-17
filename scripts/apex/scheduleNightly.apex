@@ -1,0 +1,1 @@
+AttendanceRiskScheduler.scheduleNightly();
